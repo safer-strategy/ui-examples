@@ -93,10 +93,16 @@
 | GAL-01 | Phase 1 | Pending |
 | GAL-02 | Phase 1 | Pending |
 | GAL-03 | Phase 1 | Pending |
+| EDU-01 | Phase 1 | Pending |
+| EDU-02 | Phase 1 | Pending |
+| EDU-03 | Phase 1 | Pending |
 | THM-01 | Phase 2 | Pending |
 | THM-02 | Phase 2 | Pending |
 | THM-03 | Phase 2 | Pending |
 | THM-04 | Phase 2 | Pending |
+| SCR-01 | Phase 2 | Pending |
+| SCR-02 | Phase 2 | Pending |
+| SCR-03 | Phase 2 | Pending |
 | BLD-01 | Phase 3 | Pending |
 | BLD-02 | Phase 3 | Pending |
 | BLD-03 | Phase 3 | Pending |
@@ -104,12 +110,6 @@
 | EXP-02 | Phase 4 | Pending |
 | EXP-03 | Phase 4 | Pending |
 | EXP-04 | Phase 4 | Pending |
-| SCR-01 | Phase 5 | Pending |
-| SCR-02 | Phase 5 | Pending |
-| SCR-03 | Phase 5 | Pending |
-| EDU-01 | Phase 1 | Pending |
-| EDU-02 | Phase 1 | Pending |
-| EDU-03 | Phase 1 | Pending |
 
 **Coverage:**
 - v1 requirements: 18 total
@@ -118,4 +118,4 @@
 
 ---
 *Requirements defined: 2026-01-17*
-*Last updated: 2026-01-17 after initial definition*
+*Last updated: 2026-01-17 after roadmap creation*
