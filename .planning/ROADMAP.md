@@ -29,11 +29,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. User can click any example to view full page
   4. Components are labeled with proper UI terminology (Hero, CTA, Features, etc.)
   5. Section types are clearly identified in both gallery and full-page preview
-**Plans**: TBD
+**Plans**: 3 plans in 2 waves
 
 Plans:
-- [ ] 01-01: TBD
-- [ ] 01-02: TBD
+- [ ] 01-01-PLAN.md - Project setup with Vite + React + Tailwind and 3 example components
+- [ ] 01-02-PLAN.md - Gallery UI with thumbnail cards and preview page with section labels
+- [ ] 01-03-PLAN.md - Screenshot automation with Playwright
 
 ### Phase 2: Theme System
 **Goal**: Users can instantly change the look of any example with theme switching
@@ -85,10 +86,11 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Gallery Foundation | 0/? | Not started | - |
+| 1. Gallery Foundation | 0/3 | Planned | - |
 | 2. Theme System | 0/? | Not started | - |
 | 3. Randomizer | 0/? | Not started | - |
 | 4. Code Export | 0/? | Not started | - |
 
 ---
 *Roadmap created: 2026-01-17*
+*Phase 1 planned: 2026-01-17*
