@@ -1,0 +1,121 @@
+# Requirements: Landing Page Example Gallery
+
+**Defined:** 2026-01-17
+**Core Value:** Generate implementable code examples from visual compositions
+
+## v1 Requirements
+
+### Gallery
+
+- [ ] **GAL-01**: User can browse landing page examples as thumbnail cards
+- [ ] **GAL-02**: Each example shows auto-generated screenshot preview
+- [ ] **GAL-03**: User can click example to view full page
+
+### Themes
+
+- [ ] **THM-01**: User can switch color palette on any example
+- [ ] **THM-02**: User can switch typography (font pairing) on any example
+- [ ] **THM-03**: Theme changes apply instantly without page reload
+- [ ] **THM-04**: Theme system uses semantic tokens (primary, accent) not spectrum (blue-500)
+
+### Builder
+
+- [ ] **BLD-01**: User can randomize component combinations
+- [ ] **BLD-02**: Randomizer produces valid, coherent page layouts
+- [ ] **BLD-03**: Randomized results can be viewed full-page
+
+### Export
+
+- [ ] **EXP-01**: User can copy code for any component with one click
+- [ ] **EXP-02**: User can export full page code as download
+- [ ] **EXP-03**: Exported code is production-ready (clean, formatted)
+- [ ] **EXP-04**: Copy action shows visual feedback (checkmark/toast)
+
+### Screenshots
+
+- [ ] **SCR-01**: Screenshots generate automatically on build
+- [ ] **SCR-02**: Screenshots capture consistent viewport sizes
+- [ ] **SCR-03**: Screenshots reflect current theme state
+
+### Education
+
+- [ ] **EDU-01**: Components labeled with proper UI terminology (Hero, CTA, etc.)
+- [ ] **EDU-02**: Section types clearly identified in gallery and preview
+- [ ] **EDU-03**: Labels use industry-standard design vocabulary
+
+## v2 Requirements
+
+### Gallery Enhancements
+
+- **GAL-04**: User can filter examples by category/tag
+- **GAL-05**: User can toggle responsive preview (desktop/tablet/mobile)
+- **GAL-06**: User can search examples by text
+
+### Visual Composer
+
+- **BLD-04**: User can drag-drop to compose pages from components
+- **BLD-05**: User can select hero from one example, pricing from another
+- **BLD-06**: User can save compositions permanently
+
+### Export Enhancements
+
+- **EXP-05**: User can choose export format (React, Vue, HTML/CSS)
+- **EXP-06**: Exported code matches selected framework conventions
+
+### Collections
+
+- **COL-01**: User can bookmark favorite examples
+- **COL-02**: User can organize bookmarks into collections
+- **COL-03**: Collections persist across sessions
+
+### Education Enhancements
+
+- **EDU-04**: Components have hover tooltips with definitions
+- **EDU-05**: Links to learning resources for each concept
+
+## Out of Scope
+
+| Feature | Reason |
+|---------|--------|
+| User accounts for browsing | Friction kills exploration; browse-only should be frictionless |
+| Multi-step export flows | Defeats quick handoff purpose; one-click is the goal |
+| Full CMS/backend | Different product category; this is local-first code reference |
+| AI-generated designs | Quality inconsistent; curated human designs build trust |
+| Social features | Dilutes focus on utility; this is a tool, not a community |
+| Real-time collaboration | Massive complexity; Figma owns this space |
+| Custom component creation | Infinite scope; pre-built components only |
+| Animation builder | Complexity for diminishing returns; link to Framer/Rive |
+
+## Traceability
+
+| Requirement | Phase | Status |
+|-------------|-------|--------|
+| GAL-01 | Phase 1 | Pending |
+| GAL-02 | Phase 1 | Pending |
+| GAL-03 | Phase 1 | Pending |
+| THM-01 | Phase 2 | Pending |
+| THM-02 | Phase 2 | Pending |
+| THM-03 | Phase 2 | Pending |
+| THM-04 | Phase 2 | Pending |
+| BLD-01 | Phase 3 | Pending |
+| BLD-02 | Phase 3 | Pending |
+| BLD-03 | Phase 3 | Pending |
+| EXP-01 | Phase 4 | Pending |
+| EXP-02 | Phase 4 | Pending |
+| EXP-03 | Phase 4 | Pending |
+| EXP-04 | Phase 4 | Pending |
+| SCR-01 | Phase 5 | Pending |
+| SCR-02 | Phase 5 | Pending |
+| SCR-03 | Phase 5 | Pending |
+| EDU-01 | Phase 1 | Pending |
+| EDU-02 | Phase 1 | Pending |
+| EDU-03 | Phase 1 | Pending |
+
+**Coverage:**
+- v1 requirements: 18 total
+- Mapped to phases: 18
+- Unmapped: 0
+
+---
+*Requirements defined: 2026-01-17*
+*Last updated: 2026-01-17 after initial definition*
