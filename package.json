@@ -9,7 +9,9 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "screenshots": "tsx scripts/generate-screenshots.ts",
-    "screenshots:dev": "npm run dev & sleep 3 && npm run screenshots && kill %1"
+    "screenshots:dev": "npm run dev & sleep 3 && npm run screenshots && kill %1",
+    "screenshots:generate": "npm run dev & sleep 3 && npm run screenshots; kill %1 2>/dev/null || true",
+    "screenshots:ci": "npm run build && npm run preview & sleep 3 && npm run screenshots; kill %1 2>/dev/null || true"
   },
   "dependencies": {
     "react": "^19.0.0",
