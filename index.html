@@ -2,6 +2,29 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      // Flash prevention: Apply theme classes before CSS renders
+      (function() {
+        try {
+          const stored = localStorage.getItem('ui-examples-theme');
+          if (stored) {
+            const { state } = JSON.parse(stored);
+            const root = document.documentElement;
+            if (state.mode === 'dark') {
+              root.classList.add('dark');
+            }
+            if (state.colorTheme && state.colorTheme !== 'default') {
+              root.classList.add('theme-' + state.colorTheme);
+            }
+            if (state.typographyTheme) {
+              root.classList.add('typography-' + state.typographyTheme);
+            }
+          }
+        } catch (e) {
+          // Ignore parse errors
+        }
+      })();
+    </script>
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>UI Examples Gallery</title>
