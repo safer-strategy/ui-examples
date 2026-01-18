@@ -23,5 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 
-# Screenshots (generated)
-public/screenshots/
+# Screenshots (generated, regenerated on build)
+public/screenshots/*.png
+!public/screenshots/.gitkeep
