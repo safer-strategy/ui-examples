@@ -25,9 +25,10 @@ export function PreviewPage() {
     if (!example) return [];
     return example.sections.map((section) => ({
       section,
-      Component: lazy(
-        () =>
-          import(`../examples/${example.id}/sections/${section.component}.tsx`)
+      Component: lazy(() =>
+        import(`../examples/${example.id}/sections/${section.component}.tsx`).then(
+          (module) => ({ default: module[section.component] })
+        )
       ),
     }));
   }, [example]);

@@ -57,6 +57,7 @@ export function ComposedPreviewPage() {
   const state = encodedState ? decodeState(encodedState) : null;
 
   // Resolve section references to actual section data (including description)
+  // Note: Use encodedState as dependency, not state, since state is a new object each render
   const resolvedSections = useMemo((): ResolvedSection[] => {
     if (!state || !state.sections) return [];
 
@@ -77,18 +78,17 @@ export function ComposedPreviewPage() {
         };
       })
       .filter((s): s is ResolvedSection => s !== null);
-  }, [state]);
+  }, [encodedState]);
 
   // Create lazy components for each section
   // useMemo prevents re-creating lazy components on every render
   const LazyComponents = useMemo(() => {
     return resolvedSections.map((section) => ({
       section,
-      Component: lazy(
-        () =>
-          import(
-            `../examples/${section.exampleId}/sections/${section.component}.tsx`
-          )
+      Component: lazy(() =>
+        import(
+          `../examples/${section.exampleId}/sections/${section.component}.tsx`
+        ).then((module) => ({ default: module[section.component] }))
       ),
     }));
   }, [resolvedSections]);
