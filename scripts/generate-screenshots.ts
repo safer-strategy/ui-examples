@@ -63,6 +63,31 @@ async function disableAnimations(page: Page) {
   });
 }
 
+async function applyTheme(
+  page: Page,
+  colorTheme: string = 'default',
+  mode: string = 'light'
+) {
+  await page.evaluate(({ colorTheme, mode }) => {
+    const root = document.documentElement;
+
+    // Clear existing theme classes
+    root.classList.remove('light', 'dark');
+    root.classList.remove('theme-ocean', 'theme-sunset', 'theme-forest');
+    root.classList.remove('typography-modern', 'typography-classic');
+
+    // Apply specified theme (default to light mode, default color, modern typography)
+    root.classList.add(mode);
+    if (colorTheme !== 'default') {
+      root.classList.add(`theme-${colorTheme}`);
+    }
+    root.classList.add('typography-modern');
+  }, { colorTheme, mode });
+
+  // Wait for CSS transitions to complete
+  await page.waitForTimeout(100);
+}
+
 async function captureExample(
   page: Page,
   exampleId: string,
@@ -75,6 +100,7 @@ async function captureExample(
   try {
     await page.goto(url, { timeout: CONFIG.timeout });
     await disableAnimations(page);
+    await applyTheme(page, 'default', 'light');
     await waitForPageReady(page);
 
     // Capture full page screenshot
