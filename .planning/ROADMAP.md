@@ -12,7 +12,7 @@ This roadmap delivers a visual landing page gallery with theme switching and cod
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Gallery Foundation** - Browsable example gallery with educational labels
+- [x] **Phase 1: Gallery Foundation** - Browsable example gallery with educational labels
 - [ ] **Phase 2: Theme System** - Color and typography switching with screenshot automation
 - [ ] **Phase 3: Randomizer** - Component combination generator for inspiration
 - [ ] **Phase 4: Code Export** - Production-ready code generation and download
@@ -32,9 +32,9 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 3 plans in 2 waves
 
 Plans:
-- [ ] 01-01-PLAN.md - Project setup with Vite + React + Tailwind and 3 example components
-- [ ] 01-02-PLAN.md - Gallery UI with thumbnail cards and preview page with section labels
-- [ ] 01-03-PLAN.md - Screenshot automation with Playwright
+- [x] 01-01-PLAN.md - Project setup with Vite + React + Tailwind and 3 example components
+- [x] 01-02-PLAN.md - Gallery UI with thumbnail cards and preview page with section labels
+- [x] 01-03-PLAN.md - Screenshot automation with Playwright
 
 ### Phase 2: Theme System
 **Goal**: Users can instantly change the look of any example with theme switching
@@ -86,7 +86,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Gallery Foundation | 0/3 | Planned | - |
+| 1. Gallery Foundation | 3/3 | Complete | 2026-01-17 |
 | 2. Theme System | 0/? | Not started | - |
 | 3. Randomizer | 0/? | Not started | - |
 | 4. Code Export | 0/? | Not started | - |
@@ -94,3 +94,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 ---
 *Roadmap created: 2026-01-17*
 *Phase 1 planned: 2026-01-17*
+*Phase 1 complete: 2026-01-17*

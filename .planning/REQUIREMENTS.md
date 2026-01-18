@@ -7,9 +7,9 @@
 
 ### Gallery
 
-- [ ] **GAL-01**: User can browse landing page examples as thumbnail cards
-- [ ] **GAL-02**: Each example shows auto-generated screenshot preview
-- [ ] **GAL-03**: User can click example to view full page
+- [x] **GAL-01**: User can browse landing page examples as thumbnail cards
+- [x] **GAL-02**: Each example shows auto-generated screenshot preview
+- [x] **GAL-03**: User can click example to view full page
 
 ### Themes
 
@@ -39,9 +39,9 @@
 
 ### Education
 
-- [ ] **EDU-01**: Components labeled with proper UI terminology (Hero, CTA, etc.)
-- [ ] **EDU-02**: Section types clearly identified in gallery and preview
-- [ ] **EDU-03**: Labels use industry-standard design vocabulary
+- [x] **EDU-01**: Components labeled with proper UI terminology (Hero, CTA, etc.)
+- [x] **EDU-02**: Section types clearly identified in gallery and preview
+- [x] **EDU-03**: Labels use industry-standard design vocabulary
 
 ## v2 Requirements
 
@@ -90,12 +90,12 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| GAL-01 | Phase 1 | Pending |
-| GAL-02 | Phase 1 | Pending |
-| GAL-03 | Phase 1 | Pending |
-| EDU-01 | Phase 1 | Pending |
-| EDU-02 | Phase 1 | Pending |
-| EDU-03 | Phase 1 | Pending |
+| GAL-01 | Phase 1 | Complete |
+| GAL-02 | Phase 1 | Complete |
+| GAL-03 | Phase 1 | Complete |
+| EDU-01 | Phase 1 | Complete |
+| EDU-02 | Phase 1 | Complete |
+| EDU-03 | Phase 1 | Complete |
 | THM-01 | Phase 2 | Pending |
 | THM-02 | Phase 2 | Pending |
 | THM-03 | Phase 2 | Pending |
@@ -118,4 +118,4 @@
 
 ---
 *Requirements defined: 2026-01-17*
-*Last updated: 2026-01-17 after roadmap creation*
+*Last updated: 2026-01-17 after Phase 1 complete*
