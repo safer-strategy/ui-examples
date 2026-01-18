@@ -13,10 +13,10 @@
 
 ### Themes
 
-- [ ] **THM-01**: User can switch color palette on any example
-- [ ] **THM-02**: User can switch typography (font pairing) on any example
-- [ ] **THM-03**: Theme changes apply instantly without page reload
-- [ ] **THM-04**: Theme system uses semantic tokens (primary, accent) not spectrum (blue-500)
+- [x] **THM-01**: User can switch color palette on any example
+- [x] **THM-02**: User can switch typography (font pairing) on any example
+- [x] **THM-03**: Theme changes apply instantly without page reload
+- [x] **THM-04**: Theme system uses semantic tokens (primary, accent) not spectrum (blue-500)
 
 ### Builder
 
@@ -33,9 +33,9 @@
 
 ### Screenshots
 
-- [ ] **SCR-01**: Screenshots generate automatically on build
-- [ ] **SCR-02**: Screenshots capture consistent viewport sizes
-- [ ] **SCR-03**: Screenshots reflect current theme state
+- [x] **SCR-01**: Screenshots generate automatically on build
+- [x] **SCR-02**: Screenshots capture consistent viewport sizes
+- [x] **SCR-03**: Screenshots reflect current theme state
 
 ### Education
 
@@ -96,13 +96,13 @@
 | EDU-01 | Phase 1 | Complete |
 | EDU-02 | Phase 1 | Complete |
 | EDU-03 | Phase 1 | Complete |
-| THM-01 | Phase 2 | Pending |
-| THM-02 | Phase 2 | Pending |
-| THM-03 | Phase 2 | Pending |
-| THM-04 | Phase 2 | Pending |
-| SCR-01 | Phase 2 | Pending |
-| SCR-02 | Phase 2 | Pending |
-| SCR-03 | Phase 2 | Pending |
+| THM-01 | Phase 2 | Complete |
+| THM-02 | Phase 2 | Complete |
+| THM-03 | Phase 2 | Complete |
+| THM-04 | Phase 2 | Complete |
+| SCR-01 | Phase 2 | Complete |
+| SCR-02 | Phase 2 | Complete |
+| SCR-03 | Phase 2 | Complete |
 | BLD-01 | Phase 3 | Pending |
 | BLD-02 | Phase 3 | Pending |
 | BLD-03 | Phase 3 | Pending |
@@ -118,4 +118,4 @@
 
 ---
 *Requirements defined: 2026-01-17*
-*Last updated: 2026-01-17 after Phase 1 complete*
+*Last updated: 2026-01-17 after Phase 2 complete*
