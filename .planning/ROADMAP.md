@@ -46,11 +46,12 @@ Plans:
   3. Theme changes apply without page reload
   4. Theme system uses semantic tokens (primary, accent) not spectrum colors (blue-500)
   5. Screenshots automatically regenerate on build and reflect current theme state
-**Plans**: TBD
+**Plans**: 3 plans in 2 waves
 
 Plans:
-- [ ] 02-01: TBD
-- [ ] 02-02: TBD
+- [ ] 02-01-PLAN.md - Theme infrastructure (CSS tokens, Tailwind @theme, Zustand store)
+- [ ] 02-02-PLAN.md - Component migration and ThemeSwitcher UI
+- [ ] 02-03-PLAN.md - Screenshot theme integration
 
 ### Phase 3: Randomizer
 **Goal**: Users can generate unexpected component combinations for inspiration
@@ -87,7 +88,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Gallery Foundation | 3/3 | Complete | 2026-01-17 |
-| 2. Theme System | 0/? | Not started | - |
+| 2. Theme System | 0/3 | Planned | - |
 | 3. Randomizer | 0/? | Not started | - |
 | 4. Code Export | 0/? | Not started | - |
 
@@ -95,3 +96,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 *Roadmap created: 2026-01-17*
 *Phase 1 planned: 2026-01-17*
 *Phase 1 complete: 2026-01-17*
+*Phase 2 planned: 2026-01-17*
