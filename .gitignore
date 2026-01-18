@@ -26,3 +26,7 @@ dist-ssr
 # Screenshots (generated, regenerated on build)
 public/screenshots/*.png
 !public/screenshots/.gitkeep
+
+# Dev server management
+.dev-server.pid
+.dev-server.log
