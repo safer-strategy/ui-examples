@@ -41,15 +41,15 @@ const tiers = [
 
 export function Pricing() {
   return (
-    <section className="bg-gray-50 py-24 sm:py-32">
+    <section className="bg-muted py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         {/* Section header */}
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-base font-semibold leading-7 text-indigo-600">Pricing</h2>
-          <p className="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <h2 className="text-base font-semibold leading-7 text-primary">Pricing</h2>
+          <p className="font-heading mt-2 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
             Simple, transparent pricing
           </p>
-          <p className="mt-6 text-lg leading-8 text-gray-600">
+          <p className="mt-6 text-lg leading-8 text-muted-foreground">
             Start free and scale as you grow. No hidden fees, no surprises.
           </p>
         </div>
@@ -61,28 +61,28 @@ export function Pricing() {
               key={tier.name}
               className={`flex flex-col rounded-3xl p-8 ring-1 ${
                 tier.featured
-                  ? 'bg-indigo-600 ring-indigo-600'
-                  : 'bg-white ring-gray-200'
+                  ? 'bg-primary ring-primary'
+                  : 'bg-card ring-border'
               }`}
             >
               <h3
-                className={`text-lg font-semibold leading-8 ${
-                  tier.featured ? 'text-white' : 'text-gray-900'
+                className={`font-heading text-lg font-semibold leading-8 ${
+                  tier.featured ? 'text-primary-foreground' : 'text-foreground'
                 }`}
               >
                 {tier.name}
               </h3>
               <p
                 className={`mt-4 text-sm leading-6 ${
-                  tier.featured ? 'text-indigo-100' : 'text-gray-600'
+                  tier.featured ? 'text-primary-foreground/80' : 'text-muted-foreground'
                 }`}
               >
                 {tier.description}
               </p>
               <p className="mt-6 flex items-baseline gap-x-1">
                 <span
-                  className={`text-4xl font-bold tracking-tight ${
-                    tier.featured ? 'text-white' : 'text-gray-900'
+                  className={`font-heading text-4xl font-bold tracking-tight ${
+                    tier.featured ? 'text-primary-foreground' : 'text-foreground'
                   }`}
                 >
                   {tier.price}
@@ -90,7 +90,7 @@ export function Pricing() {
                 {tier.price !== 'Custom' && (
                   <span
                     className={`text-sm font-semibold leading-6 ${
-                      tier.featured ? 'text-indigo-100' : 'text-gray-600'
+                      tier.featured ? 'text-primary-foreground/80' : 'text-muted-foreground'
                     }`}
                   >
                     /month
@@ -99,14 +99,14 @@ export function Pricing() {
               </p>
               <ul
                 className={`mt-8 space-y-3 text-sm leading-6 ${
-                  tier.featured ? 'text-indigo-100' : 'text-gray-600'
+                  tier.featured ? 'text-primary-foreground/80' : 'text-muted-foreground'
                 }`}
               >
                 {tier.features.map((feature) => (
                   <li key={feature} className="flex gap-x-3">
                     <svg
                       className={`h-6 w-5 flex-none ${
-                        tier.featured ? 'text-white' : 'text-indigo-600'
+                        tier.featured ? 'text-primary-foreground' : 'text-primary'
                       }`}
                       viewBox="0 0 20 20"
                       fill="currentColor"
@@ -124,10 +124,10 @@ export function Pricing() {
               </ul>
               <a
                 href="#"
-                className={`mt-8 block rounded-lg px-3.5 py-2.5 text-center text-sm font-semibold shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${
+                className={`mt-8 block rounded-lg px-3.5 py-2.5 text-center text-sm font-semibold shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 transition-colors ${
                   tier.featured
-                    ? 'bg-white text-indigo-600 hover:bg-indigo-50 focus-visible:outline-white'
-                    : 'bg-indigo-600 text-white hover:bg-indigo-500 focus-visible:outline-indigo-600'
+                    ? 'bg-background text-primary hover:bg-muted focus-visible:outline-background'
+                    : 'bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:outline-ring'
                 }`}
               >
                 {tier.cta}

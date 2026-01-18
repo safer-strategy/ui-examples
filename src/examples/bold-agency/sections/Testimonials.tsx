@@ -21,14 +21,14 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section className="bg-gray-50 py-24 sm:py-32">
+    <section className="bg-muted py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         {/* Section header */}
         <div className="max-w-2xl">
-          <h2 className="text-base font-semibold uppercase tracking-widest text-gray-500">
+          <h2 className="text-base font-semibold uppercase tracking-widest text-muted-foreground">
             Client stories
           </h2>
-          <p className="mt-4 text-4xl font-black tracking-tight text-gray-900 sm:text-5xl">
+          <p className="font-heading mt-4 text-4xl font-black tracking-tight text-foreground sm:text-5xl">
             Words from those
             <br />
             we've worked with
@@ -40,14 +40,14 @@ export function Testimonials() {
           {testimonials.map((testimonial) => (
             <div
               key={testimonial.author}
-              className="flex flex-col rounded-2xl bg-white p-8 shadow-sm ring-1 ring-gray-200"
+              className="flex flex-col rounded-2xl bg-card p-8 shadow-sm ring-1 ring-border"
             >
               {/* Quote */}
               <blockquote className="flex-1">
-                <svg className="h-8 w-8 text-amber-400" fill="currentColor" viewBox="0 0 32 32">
+                <svg className="h-8 w-8 text-accent" fill="currentColor" viewBox="0 0 32 32">
                   <path d="M9.352 4C4.456 7.456 1 13.12 1 19.36c0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L9.352 4zm16.512 0c-4.8 3.456-8.256 9.12-8.256 15.36 0 5.088 3.072 8.064 6.624 8.064 3.264 0 5.856-2.688 5.856-5.856 0-3.168-2.304-5.472-5.184-5.472-.576 0-1.248.096-1.44.192.48-3.264 3.456-7.104 6.528-9.024L25.864 4z" />
                 </svg>
-                <p className="mt-4 text-lg leading-relaxed text-gray-700">
+                <p className="mt-4 text-lg leading-relaxed text-card-foreground/80">
                   {testimonial.quote}
                 </p>
               </blockquote>
@@ -60,8 +60,8 @@ export function Testimonials() {
                   className="h-12 w-12 rounded-full object-cover"
                 />
                 <div>
-                  <p className="font-bold text-gray-900">{testimonial.author}</p>
-                  <p className="text-sm text-gray-500">{testimonial.role}</p>
+                  <p className="font-bold text-card-foreground">{testimonial.author}</p>
+                  <p className="text-sm text-muted-foreground">{testimonial.role}</p>
                 </div>
               </div>
             </div>
@@ -70,14 +70,14 @@ export function Testimonials() {
 
         {/* Client logos */}
         <div className="mt-20">
-          <p className="text-center text-sm font-semibold uppercase tracking-widest text-gray-500">
+          <p className="text-center text-sm font-semibold uppercase tracking-widest text-muted-foreground">
             Trusted by industry leaders
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-x-12 gap-y-8">
             {['TechFlow', 'Elevate', 'Apex', 'Momentum', 'Quantum', 'Stellar'].map((company) => (
               <span
                 key={company}
-                className="text-2xl font-black text-gray-300"
+                className="font-heading text-2xl font-black text-muted-foreground/50"
               >
                 {company}
               </span>

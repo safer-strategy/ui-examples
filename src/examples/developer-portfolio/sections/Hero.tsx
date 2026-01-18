@@ -1,16 +1,16 @@
 export function Hero() {
   return (
-    <section className="bg-white py-24 sm:py-32">
+    <section className="bg-background py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:max-w-none lg:flex lg:items-center lg:gap-x-16">
           {/* Profile image */}
           <div className="lg:flex-shrink-0">
             <div className="relative mx-auto h-40 w-40 sm:h-48 sm:w-48 lg:h-56 lg:w-56">
-              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-emerald-400 to-cyan-500 blur-2xl opacity-30" />
+              <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary to-accent blur-2xl opacity-30" />
               <img
                 src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&q=80&fit=crop"
                 alt="Alex Rivera"
-                className="relative rounded-full object-cover h-full w-full ring-4 ring-white shadow-xl"
+                className="relative rounded-full object-cover h-full w-full ring-4 ring-background shadow-xl"
               />
             </div>
           </div>
@@ -20,22 +20,22 @@ export function Hero() {
             {/* Status badge */}
             <div className="flex items-center gap-2">
               <span className="relative flex h-3 w-3">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
               </span>
-              <span className="text-sm text-gray-600">Available for freelance</span>
+              <span className="text-sm text-muted-foreground">Available for freelance</span>
             </div>
 
             {/* Name and title */}
-            <h1 className="mt-4 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">
+            <h1 className="font-heading mt-4 text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
               Alex Rivera
             </h1>
-            <p className="mt-2 text-xl text-emerald-600 font-medium">
+            <p className="mt-2 text-xl text-primary font-medium">
               Full Stack Developer
             </p>
 
             {/* Bio */}
-            <p className="mt-6 text-lg leading-8 text-gray-600 max-w-xl">
+            <p className="mt-6 text-lg leading-8 text-muted-foreground max-w-xl">
               I build web applications that are fast, accessible, and delightful to use.
               6+ years of experience working with startups and enterprises. Currently focused
               on React, Node.js, and cloud architecture.
@@ -46,7 +46,7 @@ export function Hero() {
               {['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'AWS'].map((tech) => (
                 <span
                   key={tech}
-                  className="inline-flex items-center rounded-full bg-gray-100 px-3 py-1 text-sm font-medium text-gray-700"
+                  className="inline-flex items-center rounded-full bg-muted px-3 py-1 text-sm font-medium text-muted-foreground"
                 >
                   {tech}
                 </span>
@@ -57,7 +57,7 @@ export function Hero() {
             <div className="mt-8 flex items-center gap-4">
               <a
                 href="https://github.com"
-                className="text-gray-400 hover:text-gray-900 transition-colors"
+                className="text-muted-foreground hover:text-foreground transition-colors"
                 aria-label="GitHub"
               >
                 <svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
@@ -66,7 +66,7 @@ export function Hero() {
               </a>
               <a
                 href="https://linkedin.com"
-                className="text-gray-400 hover:text-gray-900 transition-colors"
+                className="text-muted-foreground hover:text-foreground transition-colors"
                 aria-label="LinkedIn"
               >
                 <svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
@@ -75,7 +75,7 @@ export function Hero() {
               </a>
               <a
                 href="https://twitter.com"
-                className="text-gray-400 hover:text-gray-900 transition-colors"
+                className="text-muted-foreground hover:text-foreground transition-colors"
                 aria-label="Twitter"
               >
                 <svg className="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
@@ -88,7 +88,7 @@ export function Hero() {
             <div className="mt-8">
               <a
                 href="#contact"
-                className="inline-flex items-center rounded-lg bg-gray-900 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-gray-700 transition-colors"
+                className="inline-flex items-center rounded-lg bg-foreground px-6 py-3 text-sm font-semibold text-background shadow-sm hover:bg-foreground/90 transition-colors"
               >
                 Get in touch
                 <svg className="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">

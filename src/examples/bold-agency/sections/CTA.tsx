@@ -1,19 +1,19 @@
 export function CTA() {
   return (
-    <section className="bg-gray-900 py-24 sm:py-32">
+    <section className="bg-foreground py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
           {/* Headline */}
-          <h2 className="text-4xl font-black tracking-tight text-white sm:text-6xl">
+          <h2 className="font-heading text-4xl font-black tracking-tight text-background sm:text-6xl">
             Ready to make
             <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-orange-500">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent to-primary">
               your mark?
             </span>
           </h2>
 
           {/* Description */}
-          <p className="mt-6 text-xl leading-8 text-gray-300">
+          <p className="mt-6 text-xl leading-8 text-background/70">
             Let's talk about how we can help transform your brand and drive real results.
             No pitch decks, just a conversation.
           </p>
@@ -22,7 +22,7 @@ export function CTA() {
           <div className="mt-12 flex flex-wrap items-center justify-center gap-6">
             <a
               href="#"
-              className="inline-flex items-center rounded-full bg-white px-8 py-4 text-base font-bold text-gray-900 shadow-lg hover:bg-gray-100 transition-colors"
+              className="inline-flex items-center rounded-full bg-background px-8 py-4 text-base font-bold text-foreground shadow-lg hover:bg-muted transition-colors"
             >
               Start a project
               <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
@@ -31,14 +31,14 @@ export function CTA() {
             </a>
             <a
               href="mailto:hello@vanguard.agency"
-              className="text-base font-semibold text-white hover:text-amber-400 transition-colors"
+              className="text-base font-semibold text-background hover:text-accent transition-colors"
             >
               hello@vanguard.agency
             </a>
           </div>
 
           {/* Contact info */}
-          <div className="mt-16 flex flex-wrap items-center justify-center gap-8 text-gray-400">
+          <div className="mt-16 flex flex-wrap items-center justify-center gap-8 text-background/60">
             <div className="flex items-center gap-2">
               <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -57,7 +57,7 @@ export function CTA() {
       </div>
 
       {/* Decorative gradient line */}
-      <div className="mt-24 h-px bg-gradient-to-r from-transparent via-amber-400/50 to-transparent" />
+      <div className="mt-24 h-px bg-gradient-to-r from-transparent via-accent/50 to-transparent" />
     </section>
   );
 }

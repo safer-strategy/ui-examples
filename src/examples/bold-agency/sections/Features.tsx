@@ -23,14 +23,14 @@ const services = [
 
 export function Features() {
   return (
-    <section className="bg-white py-24 sm:py-32">
+    <section className="bg-background py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         {/* Section header */}
         <div className="max-w-2xl">
-          <h2 className="text-base font-semibold uppercase tracking-widest text-gray-500">
+          <h2 className="text-base font-semibold uppercase tracking-widest text-muted-foreground">
             What we do
           </h2>
-          <p className="mt-4 text-4xl font-black tracking-tight text-gray-900 sm:text-5xl">
+          <p className="font-heading mt-4 text-4xl font-black tracking-tight text-foreground sm:text-5xl">
             Services that
             <br />
             drive results
@@ -43,7 +43,7 @@ export function Features() {
             <a
               key={service.title}
               href="#"
-              className="group relative overflow-hidden rounded-2xl bg-gray-900"
+              className="group relative overflow-hidden rounded-2xl bg-foreground"
             >
               {/* Background image */}
               <div className="aspect-[4/3]">
@@ -56,11 +56,11 @@ export function Features() {
 
               {/* Content overlay */}
               <div className="absolute inset-0 flex flex-col justify-end p-8">
-                <h3 className="text-2xl font-bold text-white">{service.title}</h3>
-                <p className="mt-2 text-gray-300 opacity-0 translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
+                <h3 className="font-heading text-2xl font-bold text-background">{service.title}</h3>
+                <p className="mt-2 text-background/70 opacity-0 translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
                   {service.description}
                 </p>
-                <div className="mt-4 flex items-center text-amber-400 opacity-0 translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
+                <div className="mt-4 flex items-center text-accent opacity-0 translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">
                   <span className="text-sm font-semibold">Learn more</span>
                   <svg className="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />

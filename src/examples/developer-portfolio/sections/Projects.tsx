@@ -35,17 +35,17 @@ const projects = [
 
 export function Projects() {
   return (
-    <section className="bg-gray-50 py-24 sm:py-32">
+    <section className="bg-muted py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         {/* Section header */}
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-base font-semibold leading-7 text-emerald-600">
+          <h2 className="text-base font-semibold leading-7 text-primary">
             Portfolio
           </h2>
-          <p className="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          <p className="font-heading mt-2 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
             Featured Projects
           </p>
-          <p className="mt-6 text-lg leading-8 text-gray-600">
+          <p className="mt-6 text-lg leading-8 text-muted-foreground">
             A selection of projects I've worked on, from side projects to client work.
           </p>
         </div>
@@ -55,7 +55,7 @@ export function Projects() {
           {projects.map((project) => (
             <article
               key={project.title}
-              className="group relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-gray-200 transition-all hover:shadow-lg"
+              className="group relative flex flex-col overflow-hidden rounded-2xl bg-card shadow-sm ring-1 ring-border transition-all hover:shadow-lg"
             >
               {/* Project image */}
               <div className="aspect-[16/9] overflow-hidden">
@@ -68,10 +68,10 @@ export function Projects() {
 
               {/* Content */}
               <div className="flex flex-1 flex-col p-6">
-                <h3 className="text-xl font-semibold text-gray-900">
+                <h3 className="font-heading text-xl font-semibold text-card-foreground">
                   {project.title}
                 </h3>
-                <p className="mt-2 flex-1 text-gray-600">
+                <p className="mt-2 flex-1 text-muted-foreground">
                   {project.description}
                 </p>
 
@@ -80,7 +80,7 @@ export function Projects() {
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700"
+                      className="inline-flex items-center rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-medium text-primary"
                     >
                       {tag}
                     </span>
@@ -91,13 +91,13 @@ export function Projects() {
                 <div className="mt-6 flex items-center gap-4">
                   <a
                     href={project.link}
-                    className="text-sm font-semibold text-gray-900 hover:text-emerald-600 transition-colors"
+                    className="text-sm font-semibold text-card-foreground hover:text-primary transition-colors"
                   >
                     View project <span aria-hidden="true">&rarr;</span>
                   </a>
                   <a
                     href={project.github}
-                    className="text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors"
+                    className="text-sm font-medium text-muted-foreground hover:text-card-foreground transition-colors"
                   >
                     <span className="flex items-center gap-1">
                       <svg className="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
@@ -116,7 +116,7 @@ export function Projects() {
         <div className="mt-12 text-center">
           <a
             href="#"
-            className="text-sm font-semibold text-emerald-600 hover:text-emerald-500 transition-colors"
+            className="text-sm font-semibold text-primary hover:text-primary/80 transition-colors"
           >
             View all projects <span aria-hidden="true">&rarr;</span>
           </a>

@@ -1,6 +1,6 @@
 export function Hero() {
   return (
-    <section className="relative bg-gray-900 overflow-hidden">
+    <section className="relative bg-foreground overflow-hidden">
       {/* Background pattern */}
       <div className="absolute inset-0 opacity-20">
         <div className="absolute inset-0" style={{
@@ -11,21 +11,21 @@ export function Hero() {
       <div className="relative mx-auto max-w-7xl px-6 py-32 sm:py-48 lg:px-8 lg:py-56">
         <div className="max-w-3xl">
           {/* Overline */}
-          <p className="text-sm font-semibold uppercase tracking-widest text-amber-400">
+          <p className="text-sm font-semibold uppercase tracking-widest text-accent">
             Award-winning creative agency
           </p>
 
           {/* Headline */}
-          <h1 className="mt-6 text-5xl font-black tracking-tight text-white sm:text-7xl lg:text-8xl">
+          <h1 className="font-heading mt-6 text-5xl font-black tracking-tight text-background sm:text-7xl lg:text-8xl">
             We build
             <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-orange-500">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent to-primary">
               bold brands
             </span>
           </h1>
 
           {/* Description */}
-          <p className="mt-8 text-xl leading-8 text-gray-300 max-w-2xl">
+          <p className="mt-8 text-xl leading-8 text-background/70 max-w-2xl">
             Vanguard is a full-service creative agency helping ambitious companies
             make their mark. Strategy, design, and development that moves the needle.
           </p>
@@ -34,7 +34,7 @@ export function Hero() {
           <div className="mt-12 flex flex-wrap items-center gap-6">
             <a
               href="#"
-              className="inline-flex items-center rounded-full bg-white px-8 py-4 text-base font-bold text-gray-900 shadow-lg hover:bg-gray-100 transition-colors"
+              className="inline-flex items-center rounded-full bg-background px-8 py-4 text-base font-bold text-foreground shadow-lg hover:bg-muted transition-colors"
             >
               Start a project
               <svg className="ml-2 h-5 w-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
@@ -43,7 +43,7 @@ export function Hero() {
             </a>
             <a
               href="#"
-              className="text-base font-semibold text-white hover:text-amber-400 transition-colors"
+              className="text-base font-semibold text-background hover:text-accent transition-colors"
             >
               View our work
             </a>
@@ -59,15 +59,15 @@ export function Hero() {
             { value: '24', label: 'Awards won' },
           ].map((stat) => (
             <div key={stat.label}>
-              <p className="text-4xl font-black text-white">{stat.value}</p>
-              <p className="mt-1 text-sm text-gray-400">{stat.label}</p>
+              <p className="font-heading text-4xl font-black text-background">{stat.value}</p>
+              <p className="mt-1 text-sm text-background/60">{stat.label}</p>
             </div>
           ))}
         </div>
       </div>
 
       {/* Decorative gradient */}
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-amber-400/50 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-accent/50 to-transparent" />
     </section>
   );
 }
