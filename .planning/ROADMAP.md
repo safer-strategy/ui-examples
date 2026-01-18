@@ -61,10 +61,12 @@ Plans:
   1. User can click randomize to generate a new component combination
   2. Randomized results are valid, coherent page layouts (not broken combinations)
   3. User can view randomized result as a full page
-**Plans**: TBD
+**Plans**: 3 plans in 3 waves
 
 Plans:
-- [ ] 03-01: TBD
+- [ ] 03-01-PLAN.md - Randomizer foundation (Motion, Zustand store, utilities, URL sync)
+- [ ] 03-02-PLAN.md - Randomizer UI (tabs, toolbar, animated section previews)
+- [ ] 03-03-PLAN.md - Composed preview page (full-page view of randomized combination)
 
 ### Phase 4: Code Export
 **Goal**: Users can export production-ready code for any composition
@@ -89,7 +91,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 |-------|----------------|--------|-----------|
 | 1. Gallery Foundation | 3/3 | Complete | 2026-01-17 |
 | 2. Theme System | 3/3 | Complete | 2026-01-17 |
-| 3. Randomizer | 0/? | Not started | - |
+| 3. Randomizer | 0/3 | Planned | - |
 | 4. Code Export | 0/? | Not started | - |
 
 ---
@@ -98,3 +100,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 *Phase 1 complete: 2026-01-17*
 *Phase 2 planned: 2026-01-17*
 *Phase 2 complete: 2026-01-17*
+*Phase 3 planned: 2026-01-17*
