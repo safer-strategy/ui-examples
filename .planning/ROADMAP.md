@@ -77,10 +77,11 @@ Plans:
   2. User can download full page code as a file
   3. Exported code is clean, formatted, and production-ready
   4. Copy action shows visual feedback (checkmark or toast notification)
-**Plans**: TBD
+**Plans**: 2 plans in 2 waves
 
 Plans:
-- [ ] 04-01: TBD
+- [ ] 04-01-PLAN.md - Export infrastructure (Prettier, source loading, clipboard hook, download utilities)
+- [ ] 04-02-PLAN.md - Export UI (CopyButton, ExportToolbar, integration into preview pages)
 
 ## Progress
 
@@ -92,7 +93,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 | 1. Gallery Foundation | 3/3 | Complete | 2026-01-17 |
 | 2. Theme System | 3/3 | Complete | 2026-01-17 |
 | 3. Randomizer | 3/3 | Complete | 2026-01-17 |
-| 4. Code Export | 0/? | Not started | - |
+| 4. Code Export | 0/2 | Planned | - |
 
 ---
 *Roadmap created: 2026-01-17*
@@ -102,3 +103,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 *Phase 2 complete: 2026-01-17*
 *Phase 3 planned: 2026-01-17*
 *Phase 3 complete: 2026-01-17*
+*Phase 4 planned: 2026-01-17*
