@@ -15,7 +15,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 1: Gallery Foundation** - Browsable example gallery with educational labels
 - [x] **Phase 2: Theme System** - Color and typography switching with screenshot automation
 - [x] **Phase 3: Randomizer** - Component combination generator for inspiration
-- [ ] **Phase 4: Code Export** - Production-ready code generation and download
+- [x] **Phase 4: Code Export** - Production-ready code generation and download
 
 ## Phase Details
 
@@ -80,8 +80,8 @@ Plans:
 **Plans**: 2 plans in 2 waves
 
 Plans:
-- [ ] 04-01-PLAN.md - Export infrastructure (Prettier, source loading, clipboard hook, download utilities)
-- [ ] 04-02-PLAN.md - Export UI (CopyButton, ExportToolbar, integration into preview pages)
+- [x] 04-01-PLAN.md - Export infrastructure (Prettier, source loading, clipboard hook, download utilities)
+- [x] 04-02-PLAN.md - Export UI (CopyButton, ExportToolbar, integration into preview pages)
 
 ## Progress
 
@@ -93,7 +93,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 | 1. Gallery Foundation | 3/3 | Complete | 2026-01-17 |
 | 2. Theme System | 3/3 | Complete | 2026-01-17 |
 | 3. Randomizer | 3/3 | Complete | 2026-01-17 |
-| 4. Code Export | 0/2 | Planned | - |
+| 4. Code Export | 2/2 | Complete | 2026-01-17 |
 
 ---
 *Roadmap created: 2026-01-17*
@@ -104,3 +104,5 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 *Phase 3 planned: 2026-01-17*
 *Phase 3 complete: 2026-01-17*
 *Phase 4 planned: 2026-01-17*
+*Phase 4 complete: 2026-01-17*
+*MILESTONE v1.0 COMPLETE: 2026-01-17*

@@ -26,10 +26,10 @@
 
 ### Export
 
-- [ ] **EXP-01**: User can copy code for any component with one click
-- [ ] **EXP-02**: User can export full page code as download
-- [ ] **EXP-03**: Exported code is production-ready (clean, formatted)
-- [ ] **EXP-04**: Copy action shows visual feedback (checkmark/toast)
+- [x] **EXP-01**: User can copy code for any component with one click
+- [x] **EXP-02**: User can export full page code as download
+- [x] **EXP-03**: Exported code is production-ready (clean, formatted)
+- [x] **EXP-04**: Copy action shows visual feedback (checkmark/toast)
 
 ### Screenshots
 
@@ -106,10 +106,10 @@
 | BLD-01 | Phase 3 | Complete |
 | BLD-02 | Phase 3 | Complete |
 | BLD-03 | Phase 3 | Complete |
-| EXP-01 | Phase 4 | Pending |
-| EXP-02 | Phase 4 | Pending |
-| EXP-03 | Phase 4 | Pending |
-| EXP-04 | Phase 4 | Pending |
+| EXP-01 | Phase 4 | Complete |
+| EXP-02 | Phase 4 | Complete |
+| EXP-03 | Phase 4 | Complete |
+| EXP-04 | Phase 4 | Complete |
 
 **Coverage:**
 - v1 requirements: 18 total
@@ -118,4 +118,4 @@
 
 ---
 *Requirements defined: 2026-01-17*
-*Last updated: 2026-01-17 after Phase 3 complete*
+*Last updated: 2026-01-17 after Phase 4 complete - MILESTONE v1.0 COMPLETE*
