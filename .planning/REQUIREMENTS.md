@@ -20,9 +20,9 @@
 
 ### Builder
 
-- [ ] **BLD-01**: User can randomize component combinations
-- [ ] **BLD-02**: Randomizer produces valid, coherent page layouts
-- [ ] **BLD-03**: Randomized results can be viewed full-page
+- [x] **BLD-01**: User can randomize component combinations
+- [x] **BLD-02**: Randomizer produces valid, coherent page layouts
+- [x] **BLD-03**: Randomized results can be viewed full-page
 
 ### Export
 
@@ -103,9 +103,9 @@
 | SCR-01 | Phase 2 | Complete |
 | SCR-02 | Phase 2 | Complete |
 | SCR-03 | Phase 2 | Complete |
-| BLD-01 | Phase 3 | Pending |
-| BLD-02 | Phase 3 | Pending |
-| BLD-03 | Phase 3 | Pending |
+| BLD-01 | Phase 3 | Complete |
+| BLD-02 | Phase 3 | Complete |
+| BLD-03 | Phase 3 | Complete |
 | EXP-01 | Phase 4 | Pending |
 | EXP-02 | Phase 4 | Pending |
 | EXP-03 | Phase 4 | Pending |
@@ -118,4 +118,4 @@
 
 ---
 *Requirements defined: 2026-01-17*
-*Last updated: 2026-01-17 after Phase 2 complete*
+*Last updated: 2026-01-17 after Phase 3 complete*
